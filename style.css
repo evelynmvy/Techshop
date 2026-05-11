@@ -1,0 +1,223 @@
+/* O seletor * e universal, ou seja, as aparencias
+em todos os elementos da pagina */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Estilo gerais do corpo da pagina */
+body {
+    background: #ab93e4;
+    color: #281842;
+}
+
+/* Classe reutilizavel para limitar a largura do
+ conteudo e centralizar na tela */
+.conteiner {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Estiliza ao mesmo tempo topo e rodape, pois os dois tem
+ a mesma aparencia */
+.topo,
+.rodape {
+    background: #360b68;
+    color: rgb(219, 177, 230);
+    padding: 20px 0;
+}
+
+/* organiza elementos que precisam
+ do Flexbox para organizar os itens lado a lado */
+.linha,
+.menu .container,
+.busca,
+.links-topo
+{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Configuraçao especifica da linha principal do cabeçalho */
+.linha
+{
+     justify-content: space-between;
+}
+
+/* Estlizaçao da logo do site */
+.logo
+{
+    font-size: 28px;
+    font-weight: bold;
+    color: #c781f5;
+}
+
+/* Àrea do formulario de busca */
+.busca
+{
+    flex: 1;
+    max-width: 600px;
+    gap: 0;
+}
+
+/* Campo de texto de busca */
+.busca input
+{
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+}
+
+/* Estilo compartilhado pelos botões reais e links com aparência de botão */
+button,
+.botao
+{
+    background: #924dc0;
+    color: antiquewhite;
+    border: none;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Configuração específica do botão de buscar */
+.busca button
+{
+    border-radius: 0 4px 4px 0;
+}
+
+/* Estilo padrão para todos os links da pagina */
+a
+{
+    color: white;
+    text-decoration: none;
+}
+
+/* Barra de menu abaixo do cabeçalho */
+.menu
+{
+    background: #351b61;
+    padding: 12px 0;
+}
+
+/* Banner principal da página */
+.banner
+{
+    background: linear-gradient(to right, #8c62b3, #192e66);
+    color: white;
+    padding: 60px 0;
+    margin-bottom: 40px;
+}
+/* Titulo principal dentro do banner*/
+.banner h1
+{
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+/* Paragrafo do banner */
+.banner p
+{
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Titulo secundario das sessoes */
+h2
+{
+    margin: 35px 0 20px;
+}
+
+/* Classe geral para elementos em grade */
+.grade
+{
+    display: grid;
+    gap: 20px;
+}
+
+/* Grade especifica das categorias */
+.categorias
+{
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+/* Aparencia compartilhada entre cada categoria
+e os cards do produto */
+.categorias div,
+.card
+{
+    background: rgb(216, 198, 233);
+    border-radius: 10px;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(41, 1, 47, 0.067);
+}
+
+/* Ajustes específicos dos itens da categoria */
+.categoria div
+{
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Grade específica dos produtos */
+.produtos
+{
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* Card individual do produto */
+.card
+{
+    display: flex;
+    flex-direction: column;
+    transition: 0.2s;
+}
+
+/* Efeito visual quando o mouse passa por cima do card */
+.card:hover
+{
+    transform: translateY(5px);
+}
+
+/* Imagem dentro do cartão */
+.card img
+{
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Parágrafo de descrição dentro do card */
+.card p
+{
+    margin: 10px 0;
+}
+
+/* Preço do produto */
+.card strong
+{
+    color: rgb(27, 150, 150);
+    font-size: 22PX;
+    margin-bottom: 15px;
+}
+
+/* Botão que fica dentro do card */
+.card button
+{
+    margin-top: auto;
+}
+
+/* Ajustes finais ao rodape */
+.rodape
+{
+    text-align: center;
+    margin-top: 40px;
+}

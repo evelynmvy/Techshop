@@ -1,0 +1,53 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #d1b5df; /* Roxo clarinho do fundo */
+}
+
+h1 {
+    margin-bottom: 20px; 
+    color: #5e3372; /* Mudei para o roxo escuro para dar leitura */
+    font-size: 24px;
+    text-align: center;
+}
+
+/* Agora o estilo só se aplica à div do formulário */
+.caixa-login { 
+    background: rgb(94, 51, 114); /* Roxo forte */
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 300px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    color: rgb(255, 255, 255);
+}
+
+button {
+    background: #924dc0;
+    color: antiquewhite;
+    border: none;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+input {
+    background-color: #e9dcf0;
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 5px 5px;
+}
